@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Lingkong Kinge Etonge — Networking, AI & Digital Solutions specialist helping businesses build secure and scalable systems." />
+  <meta name="author" content="Lingkong Kinge Etonge" />
+  <meta property="og:title" content="Lingkong Kinge Etonge | Portfolio" />
+  <meta property="og:description" content="AI Systems | Web Development | Secure Networking" />
+  <meta property="og:image" content="assets/images/og-image.webp" />
+  <title>Lingkong Kinge Etonge | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Performance: preload critical assets -->
+  <link rel="preload" href="assets/images/profile/profile.webp" as="image" type="image/webp">
+  <link rel="preload" href="assets/css/style.css" as="style">
+
+  <!-- Favicon for all browsers -->
+  <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icons/favicon.png">
+
+  <!-- ============================================================
+       GOOGLE ANALYTICS 4 (GA4)
+       ============================================================
+       HOW TO ACTIVATE:
+       1. Go to https://analytics.google.com
+       2. Create account → New Property → Web
+       3. Measurement ID is already set to G-0W005XTX7S
+       4. Measurement ID already active — no changes needed
+       5. Deploy — data appears in GA4 Realtime within 2-3 minutes
+
+       The 'async' attribute means this script loads in the
+       background and NEVER slows down your page.
+       ============================================================ -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0W005XTX7S"></script>
+  <script>
+    /* GA4 initialisation — runs immediately, very lightweight */
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    /* Measurement ID: G-0W005XTX7S — active */
+    gtag('config', 'G-0W005XTX7S', {
+      /* Anonymise IP addresses for privacy compliance */
+      anonymize_ip: true,
+      /* Send page_view on load automatically */
+      send_page_view: true,
+      /* Page title and URL sent with every event */
+      page_title: document.title,
+      page_location: window.location.href
+    });
+  </script>
+  <!-- END: Google Analytics 4 -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="#hero" class="navbar__logo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="3" fill="#00E5FF"/>
+            <path d="M12 2v4M12 18v4M2 12h4M18 12h4" stroke="#4361EE" stroke-width="2" stroke-linecap="round"/>
+            <path d="M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8" stroke="#7B2FF7" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          Lingkong Kinge Etonge
+        </a>
+        <ul class="navbar__links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#design-work">Design</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact" class="navbar__cta">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Contact
+          </a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="hero" class="hero">
+      <div class="container hero__content">
+        <p class="hero__intro">Hello, I'm</p>
+        <h1 class="hero__name">Lingkong Kinge Etonge</h1>
+        <h2 class="hero__title">AI Systems | Web Development | Secure Networking</h2>
+        <p class="hero__description">
+          I help businesses, schools, and young entrepreneurs leverage AI, run ads, build professional websites,
+          and deploy secure network systems to grow in the digital economy.
+        </p>
+        <div class="hero__buttons">
+          <a href="https://wa.me/237672201055" class="btn btn--whatsapp" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Message Me
+          </a>
+          <a href="#portfolio" class="btn btn--secondary">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/></svg>
+            View Projects
+          </a>
+        </div>
+      </div>
+      <div class="hero__scroll-cue" aria-hidden="true"><span></span></div>
+    </section>
+
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about__grid">
+          <div class="about__image">
+            <img src="assets/images/profile/profile.webp" alt="Portrait of Lingkong Kinge Etonge" width="400" loading="lazy">
+          </div>
+          <div class="about__text">
+            <h3>Building Intelligent Digital Systems for Africa.</h3>
+            <p>I specialize in combining Artificial Intelligence, web development, and network infrastructure to create scalable digital solutions for businesses, schools, and entrepreneurs.</p>
+            <p>From AI-powered marketing content to secure school internet deployment and business websites, I design systems that help organizations operate smarter and more efficiently.</p>
+            <div class="about__stats">
+              <div class="about__stat">
+                <span class="about__stat-number" data-count="1">0</span><span class="about__stat-suffix">+</span>
+                <span class="about__stat-label">Years Exp.</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-number" data-count="5">0</span><span class="about__stat-suffix">+</span>
+                <span class="about__stat-label">Projects</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-number" data-count="15">0</span><span class="about__stat-suffix">+</span>
+                <span class="about__stat-label">Clients</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== SERVICES ===================== -->
+    <section id="services" class="services">
+      <div class="container">
+        <h2 class="section-title">My Services</h2>
+        <div class="services__grid">
+
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="4" stroke="#4361EE" stroke-width="1.5"/>
+                <path d="M8 12h8M12 8v8" stroke="#00E5FF" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="12" cy="12" r="2.5" fill="#7B2FF7" opacity="0.5"/>
+              </svg>
+            </div>
+            <h3>AI Creative & Marketing Solutions</h3>
+            <p>I offer <strong>AI Design, AI Promotional Video Editing, run high-converntional Ads and Business Automation Systems</strong> that save time and drive results.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2" stroke="#4361EE" stroke-width="1.5"/>
+                <path d="M8 21h8M12 17v4" stroke="#00E5FF" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M6 7h4M6 10h8M6 13h5" stroke="#7B2FF7" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Website Design & Development</h3>
+            <p>I build professional <strong>Portfolio Websites, Business Websites, E-commerce Systems, and School websites</strong> that convert visitors.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="5" r="2.5" stroke="#4361EE" stroke-width="1.5"/>
+                <circle cx="4.5" cy="19" r="2.5" stroke="#00E5FF" stroke-width="1.5"/>
+                <circle cx="19.5" cy="19" r="2.5" stroke="#00E5FF" stroke-width="1.5"/>
+                <path d="M12 7.5v5m-5.2 4L10 13m4 0 3.2 4" stroke="#7B2FF7" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M6.5 19h11" stroke="#4361EE" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Network Configuration & Security</h3>
+            <p>I design <strong>Small Office Networks, School Internet Deployment, Router Configuration, and Network Security Implementation.</strong></p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== PORTFOLIO ===================== -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <h2 class="section-title">Recent Projects</h2>
+        <div class="portfolio__grid">
+
+          <article class="project-card">
+            <div class="project-card__img-wrap">
+              <img src="assets/images/projects/project-1.webp" alt="Personal Portfolio Website Screenshot" loading="lazy">
+              <div class="project-card__overlay">
+                <span class="project-card__tag">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none"><polyline points="16 18 22 12 16 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><polyline points="8 6 2 12 8 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+                  Web Dev
+                </span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3>Personal Portfolio Website</h3>
+              <p>A responsive multi-page website built using HTML, CSS and JavaScript to showcase skills, services, and projects with a modern UI.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__img-wrap">
+              <img src="assets/images/projects/project-2.webp" alt="Online Digital Hub Marketing System Screenshot" loading="lazy">
+              <div class="project-card__overlay">
+                <span class="project-card__tag">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><polyline points="17 6 23 6 23 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+                  Marketing
+                </span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3>Online Digital Hub — Registration System</h3>
+              <p>A complete registration system for Online Digital Hub waiting list, for our AI Graphic Design Course with admin dashboard that permit only the admin to see who has registered. </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== DESIGN WORK CAROUSEL ===================== -->
+    <!--
+      HOW TO ADD YOUR DESIGN IMAGES:
+      1. Save your design images to: assets/images/designs/
+      2. Name them: design-1.webp, design-2.webp, design-3.webp, design-4.webp
+      3. Replace each src="assets/images/designs/design-X.webp" below with your file
+      Recommended image size: 800x600px or 1200x800px, .webp or .jpg format
+    -->
+    <section id="design-work" class="design-work">
+      <div class="container">
+
+        <h2 class="section-title">Design Work</h2>
+        <p class="design-work__subtitle">
+          A selection of creative and AI-assisted design projects — flyers, branding, social graphics, and more.
+        </p>
+
+        <!-- CAROUSEL WRAPPER -->
+        <div class="carousel" id="designCarousel" role="region" aria-label="Design work slideshow">
+
+          <!-- VIEWPORT — clips the hidden slides, only shows one at a time -->
+          <div class="carousel__viewport">
+
+          <!-- SLIDES TRACK — all slides live here, JS moves this left/right -->
+          <div class="carousel__track" id="carouselTrack">
+
+            <!-- ── SLIDE 1 ── Flyer / Event Poster -->
+            <div class="carousel__slide" role="group" aria-label="Slide 1 of 4">
+              <div class="carousel__img-wrap">
+                <!-- YOUR IMAGE SLOT 1: file must be named design-1.png in assets/images/designs/ -->
+                <img src="assets/images/designs/design-1.webp" alt="Event Flyer Design" loading="lazy">
+              </div>
+              <div class="carousel__info">
+                <span class="carousel__tag">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                  Flyers & Event Posters
+                </span>
+                <h3>Food Flyer Design</h3>
+                <p>Professional resturant promotional flyer created using AI design tools and graphic design principles for maximum visual impact.</p>
+              </div>
+            </div>
+            <!-- ── END SLIDE 1 ── -->
+
+            <!-- ── SLIDE 2 ── Social Media Graphics -->
+            <div class="carousel__slide" role="group" aria-label="Slide 2 of 4">
+              <div class="carousel__img-wrap">
+                <!-- YOUR IMAGE SLOT 2: file must be named design-2.png in assets/images/designs/ -->
+                <img src="assets/images/designs/design-2.webp" alt="Social Media Graphic" loading="lazy">
+              </div>
+              <div class="carousel__info">
+                <span class="carousel__tag">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/></svg>
+                  Social Media Graphics
+                </span>
+                <h3>Social Media Post Design</h3>
+                <p>High-engagement social media graphics designed for Online Digital Hub's Facebook and Instagram marketing campaigns.</p>
+              </div>
+            </div>
+            <!-- ── END SLIDE 2 ── -->
+
+            <!-- ── SLIDE 3 ── Business Branding / Logos -->
+            <div class="carousel__slide" role="group" aria-label="Slide 3 of 4">
+              <div class="carousel__img-wrap">
+                <!-- YOUR IMAGE SLOT 3: file must be named design-3.png in assets/images/designs/ -->
+                <img src="assets/images/designs/design-3.webp" alt="Business Branding Design" loading="lazy">
+              </div>
+              <div class="carousel__info">
+                <span class="carousel__tag">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                  Business Branding & Logos
+                </span>
+                <h3>Brand Identity Design</h3>
+                <p>Complete brand identity package including logo, color palette, and typography system for a Cameroonian business client.</p>
+              </div>
+            </div>
+            <!-- ── END SLIDE 3 ── -->
+
+            <!-- ── SLIDE 4 ── AI-Generated Designs -->
+            <div class="carousel__slide" role="group" aria-label="Slide 4 of 4">
+              <div class="carousel__img-wrap">
+                <!-- YOUR IMAGE SLOT 4: file must be named design-4.png in assets/images/designs/ -->
+                <img src="assets/images/designs/design-4.webp" alt="AI Generated Design" loading="lazy">
+              </div>
+              <div class="carousel__info">
+                <span class="carousel__tag">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  AI-Generated Designs
+                </span>
+                <h3>AI Creative Design</h3>
+                <p>Marketing visuals and promotional content created using AI tools — combining prompt engineering with professional design principles.</p>
+              </div>
+            </div>
+            <!-- ── END SLIDE 4 ── -->
+
+          </div>
+          <!-- END: carousel__track -->
+
+          </div>
+          <!-- END: carousel__viewport -->
+
+          <!-- PREV / NEXT ARROW BUTTONS -->
+          <button class="carousel__btn carousel__btn--prev" id="carouselPrev" aria-label="Previous slide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <button class="carousel__btn carousel__btn--next" id="carouselNext" aria-label="Next slide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <!-- DOT INDICATORS -->
+          <div class="carousel__dots" id="carouselDots" role="tablist" aria-label="Slide navigation">
+            <button class="carousel__dot carousel__dot--active" role="tab" aria-label="Go to slide 1" aria-selected="true"  data-index="0"></button>
+            <button class="carousel__dot"                        role="tab" aria-label="Go to slide 2" aria-selected="false" data-index="1"></button>
+            <button class="carousel__dot"                        role="tab" aria-label="Go to slide 3" aria-selected="false" data-index="2"></button>
+            <button class="carousel__dot"                        role="tab" aria-label="Go to slide 4" aria-selected="false" data-index="3"></button>
+          </div>
+
+          <!-- SLIDE COUNTER e.g. "01 / 04" -->
+          <div class="carousel__counter" aria-live="polite" aria-atomic="true">
+            <span id="carouselCurrent">01</span>
+            <span class="carousel__counter-divider">/</span>
+            <span class="carousel__counter-total">04</span>
+          </div>
+
+        </div>
+        <!-- END: carousel -->
+
+      </div>
+    </section>
+    <!-- ===================== END DESIGN WORK ===================== -->
+
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <h2 class="section-title">What Clients Say</h2>
+        <div class="testimonials__grid">
+
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote>"<b>Lingkong Kinge</b> Transformed me from a Complete Beginner to a Professional AI Designer in Just a Few Weeks."</blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar">MB</div>
+              <div>
+                <strong>Macbeckly</strong>
+                <span>Student, From Buea, Cameroon</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote>"<b>Lingkong Kinge</b> removed visible veins with natural finish. Preserved skin tone face and background, client satisfied recommends proffessional photo editing"</blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar">AB</div>
+              <div>
+                <strong>Ambi Bridget</strong>
+                <span>Client from Buea, Cameroon.</span>
+              </div>
+            </footer>
+          </article>
+   
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="contact__title">Let's Work Together</h2>
+        <p class="contact__intro">Have a project in mind or want to collaborate? Contact me directly through the channels below.</p>
+
+        <div class="contact__grid">
+
+          <div class="contact__card">
+            <div class="contact__card-icon contact__card-icon--whatsapp">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </div>
+            <h4>WhatsApp</h4>
+            <p>Available for quick chats</p>
+            <a href="https://wa.me/237672201055" class="btn btn--whatsapp" target="_blank" rel="noopener">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Chat on WhatsApp
+            </a>
+          </div>
+
+          <div class="contact__card">
+            <div class="contact__card-icon contact__card-icon--email">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2"/><polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h4>Email</h4>
+            <p>Send a detailed message</p>
+            <a href="mailto:lingkongkinge68@gmail.com" class="contact__card-link">lingkongkinge68@gmail.com</a>
+          </div>
+
+          <div class="contact__card">
+            <div class="contact__card-icon contact__card-icon--location">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h4>Location</h4>
+            <p>Based in Cameroon</p>
+            <span class="contact__card-link">Batoke, Limbe, Cameroon</span>
+          </div>
+
+          <div class="contact__card">
+            <div class="contact__card-icon contact__card-icon--social">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="18" cy="5" r="3" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="12" r="3" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="19" r="3" stroke="currentColor" stroke-width="2"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49" stroke="currentColor" stroke-width="2"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h4>Social Media</h4>
+            <p>Connect and follow</p>
+            <div class="contact__socials">
+              <a href="https://www.tiktok.com/@online.digital.hub" class="contact__social-btn contact__social-btn--tk" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.88a8.16 8.16 0 004.77 1.52V6.94a4.85 4.85 0 01-1-.25z"/></svg>
+                TikTok
+              </a>
+              <a href="https://linkedin.com/in/lingkong-kinge" class="contact__social-btn contact__social-btn--li" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <p class="site-footer__copy">&copy; <span class="current-year"></span> Lingkong Kinge Etonge. All Rights Reserved.</p>
+        <p class="site-footer__tagline">AI Systems · Web Development · Secure Networking</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ===================== FLOATING SOCIAL DOCK ===================== -->
+  <div class="floating-dock" id="floatingDock" aria-label="Quick contact links">
+
+    <a href="https://wa.me/237672201055"
+       class="floating-dock__btn floating-dock__btn--whatsapp"
+       target="_blank" rel="noopener"
+       aria-label="Chat on WhatsApp"
+       data-tooltip="WhatsApp">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <a href="https://linkedin.com/in/lingkong-kinge"
+       class="floating-dock__btn floating-dock__btn--linkedin"
+       target="_blank" rel="noopener"
+       aria-label="LinkedIn Profile"
+       data-tooltip="LinkedIn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+    </a>
+
+    <a href="https://www.tiktok.com/@online.digital.hub"
+       class="floating-dock__btn floating-dock__btn--tiktok"
+       target="_blank" rel="noopener"
+       aria-label="TikTok Profile"
+       data-tooltip="TikTok">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.88a8.16 8.16 0 004.77 1.52V6.94a4.85 4.85 0 01-1-.25z"/></svg>
+    </a>
+
+    <a href="mailto:lingkongkinge68@gmail.com"
+       class="floating-dock__btn floating-dock__btn--email"
+       aria-label="Send Email"
+       data-tooltip="Email">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2.2"/><polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2.2"/></svg>
+    </a>
+
+  </div>
+  <!-- END: floating-dock -->
+
+
+  <!-- ===================== CIRCUIT CORNER ORNAMENTS ===================== -->
+  <!--
+    Four fixed SVG circuit decorations — one in each corner of the viewport.
+    position: fixed means they stay in place as the user scrolls.
+    pointer-events: none means they never block clicks.
+    aria-hidden: true means screen readers ignore them (decorative only).
+  -->
+
+  <!-- TOP LEFT -->
+  <div class="circuit-corner circuit-corner--tl" aria-hidden="true">
+    <svg width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Outer L-shaped border lines -->
+      <path d="M2 80 L2 2 L80 2" stroke="#4361EE" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+      <!-- Inner L offset -->
+      <path d="M12 70 L12 12 L70 12" stroke="#7B2FF7" stroke-width="1" stroke-linecap="round" opacity="0.4"/>
+      <!-- Horizontal trace lines -->
+      <line x1="2"  y1="30" x2="35" y2="30" stroke="#00E5FF" stroke-width="1" opacity="0.5"/>
+      <line x1="2"  y1="50" x2="25" y2="50" stroke="#4361EE" stroke-width="1" opacity="0.4"/>
+      <line x1="12" y1="40" x2="45" y2="40" stroke="#7B2FF7" stroke-width="0.8" opacity="0.35"/>
+      <!-- Vertical trace lines -->
+      <line x1="30" y1="2"  x2="30" y2="35" stroke="#00E5FF" stroke-width="1" opacity="0.5"/>
+      <line x1="50" y1="2"  x2="50" y2="25" stroke="#4361EE" stroke-width="1" opacity="0.4"/>
+      <line x1="40" y1="12" x2="40" y2="45" stroke="#7B2FF7" stroke-width="0.8" opacity="0.35"/>
+      <!-- Junction nodes (small circles where traces meet) -->
+      <circle cx="30" cy="30" r="3"   fill="#00E5FF" opacity="0.8"/>
+      <circle cx="50" cy="12" r="2"   fill="#4361EE" opacity="0.7"/>
+      <circle cx="12" cy="50" r="2"   fill="#4361EE" opacity="0.7"/>
+      <circle cx="40" cy="40" r="2.5" fill="#7B2FF7" opacity="0.6"/>
+      <circle cx="2"  cy="2"  r="4"   fill="#00E5FF" opacity="0.9"/>
+      <!-- Chip-style rectangle -->
+      <rect x="55" y="14" width="22" height="14" rx="2" stroke="#4361EE" stroke-width="1" opacity="0.5"/>
+      <line x1="59" y1="14" x2="59" y2="28" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="63" y1="14" x2="63" y2="28" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="67" y1="14" x2="67" y2="28" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="71" y1="14" x2="71" y2="28" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <!-- Secondary chip -->
+      <rect x="14" y="55" width="14" height="22" rx="2" stroke="#7B2FF7" stroke-width="1" opacity="0.5"/>
+      <line x1="14" y1="59" x2="28" y2="59" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="14" y1="63" x2="28" y2="63" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="14" y1="67" x2="28" y2="67" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="14" y1="71" x2="28" y2="71" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <!-- Glowing anchor dot in corner -->
+      <circle cx="2" cy="2" r="5" fill="none" stroke="#00E5FF" stroke-width="1" opacity="0.4"/>
+    </svg>
+  </div>
+
+  <!-- TOP RIGHT -->
+  <div class="circuit-corner circuit-corner--tr" aria-hidden="true">
+    <svg width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Mirror of top-left horizontally -->
+      <path d="M138 80 L138 2 L60 2" stroke="#4361EE" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+      <path d="M128 70 L128 12 L70 12" stroke="#7B2FF7" stroke-width="1" stroke-linecap="round" opacity="0.4"/>
+      <line x1="138" y1="30" x2="105" y2="30" stroke="#00E5FF" stroke-width="1" opacity="0.5"/>
+      <line x1="138" y1="50" x2="115" y2="50" stroke="#4361EE" stroke-width="1" opacity="0.4"/>
+      <line x1="128" y1="40" x2="95"  y2="40" stroke="#7B2FF7" stroke-width="0.8" opacity="0.35"/>
+      <line x1="110" y1="2"  x2="110" y2="35" stroke="#00E5FF" stroke-width="1" opacity="0.5"/>
+      <line x1="90"  y1="2"  x2="90"  y2="25" stroke="#4361EE" stroke-width="1" opacity="0.4"/>
+      <line x1="100" y1="12" x2="100" y2="45" stroke="#7B2FF7" stroke-width="0.8" opacity="0.35"/>
+      <circle cx="110" cy="30"  r="3"   fill="#00E5FF" opacity="0.8"/>
+      <circle cx="90"  cy="12"  r="2"   fill="#4361EE" opacity="0.7"/>
+      <circle cx="128" cy="50"  r="2"   fill="#4361EE" opacity="0.7"/>
+      <circle cx="100" cy="40"  r="2.5" fill="#7B2FF7" opacity="0.6"/>
+      <circle cx="138" cy="2"   r="4"   fill="#00E5FF" opacity="0.9"/>
+      <rect x="63"  y="14" width="22" height="14" rx="2" stroke="#4361EE" stroke-width="1" opacity="0.5"/>
+      <line x1="67"  y1="14" x2="67"  y2="28" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="71"  y1="14" x2="71"  y2="28" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="75"  y1="14" x2="75"  y2="28" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="79"  y1="14" x2="79"  y2="28" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <rect x="108" y="55" width="14" height="22" rx="2" stroke="#7B2FF7" stroke-width="1" opacity="0.5"/>
+      <line x1="108" y1="59" x2="122" y2="59" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="108" y1="63" x2="122" y2="63" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="108" y1="67" x2="122" y2="67" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="108" y1="71" x2="122" y2="71" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <circle cx="138" cy="2" r="5" fill="none" stroke="#00E5FF" stroke-width="1" opacity="0.4"/>
+    </svg>
+  </div>
+
+  <!-- BOTTOM LEFT -->
+  <div class="circuit-corner circuit-corner--bl" aria-hidden="true">
+    <svg width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Mirror of top-left vertically -->
+      <path d="M2 60 L2 138 L80 138" stroke="#4361EE" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+      <path d="M12 70 L12 128 L70 128" stroke="#7B2FF7" stroke-width="1" stroke-linecap="round" opacity="0.4"/>
+      <line x1="2"  y1="110" x2="35" y2="110" stroke="#00E5FF" stroke-width="1" opacity="0.5"/>
+      <line x1="2"  y1="90"  x2="25" y2="90"  stroke="#4361EE" stroke-width="1" opacity="0.4"/>
+      <line x1="12" y1="100" x2="45" y2="100" stroke="#7B2FF7" stroke-width="0.8" opacity="0.35"/>
+      <line x1="30" y1="138" x2="30" y2="105" stroke="#00E5FF" stroke-width="1" opacity="0.5"/>
+      <line x1="50" y1="138" x2="50" y2="115" stroke="#4361EE" stroke-width="1" opacity="0.4"/>
+      <line x1="40" y1="128" x2="40" y2="95"  stroke="#7B2FF7" stroke-width="0.8" opacity="0.35"/>
+      <circle cx="30"  cy="110" r="3"   fill="#00E5FF" opacity="0.8"/>
+      <circle cx="50"  cy="128" r="2"   fill="#4361EE" opacity="0.7"/>
+      <circle cx="12"  cy="90"  r="2"   fill="#4361EE" opacity="0.7"/>
+      <circle cx="40"  cy="100" r="2.5" fill="#7B2FF7" opacity="0.6"/>
+      <circle cx="2"   cy="138" r="4"   fill="#00E5FF" opacity="0.9"/>
+      <rect x="55"  y="112" width="22" height="14" rx="2" stroke="#4361EE" stroke-width="1" opacity="0.5"/>
+      <line x1="59"  y1="112" x2="59"  y2="126" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="63"  y1="112" x2="63"  y2="126" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="67"  y1="112" x2="67"  y2="126" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="71"  y1="112" x2="71"  y2="126" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <rect x="14"  y="104" width="14" height="22" rx="2" stroke="#7B2FF7" stroke-width="1" opacity="0.5"/>
+      <line x1="14"  y1="108" x2="28"  y2="108" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="14"  y1="112" x2="28"  y2="112" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="14"  y1="116" x2="28"  y2="116" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="14"  y1="120" x2="28"  y2="120" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <circle cx="2" cy="138" r="5" fill="none" stroke="#00E5FF" stroke-width="1" opacity="0.4"/>
+    </svg>
+  </div>
+
+  <!-- BOTTOM RIGHT -->
+  <div class="circuit-corner circuit-corner--br" aria-hidden="true">
+    <svg width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Mirror of top-right vertically -->
+      <path d="M138 60 L138 138 L60 138" stroke="#4361EE" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+      <path d="M128 70 L128 128 L70 128" stroke="#7B2FF7" stroke-width="1" stroke-linecap="round" opacity="0.4"/>
+      <line x1="138" y1="110" x2="105" y2="110" stroke="#00E5FF" stroke-width="1" opacity="0.5"/>
+      <line x1="138" y1="90"  x2="115" y2="90"  stroke="#4361EE" stroke-width="1" opacity="0.4"/>
+      <line x1="128" y1="100" x2="95"  y2="100" stroke="#7B2FF7" stroke-width="0.8" opacity="0.35"/>
+      <line x1="110" y1="138" x2="110" y2="105" stroke="#00E5FF" stroke-width="1" opacity="0.5"/>
+      <line x1="90"  y1="138" x2="90"  y2="115" stroke="#4361EE" stroke-width="1" opacity="0.4"/>
+      <line x1="100" y1="128" x2="100" y2="95"  stroke="#7B2FF7" stroke-width="0.8" opacity="0.35"/>
+      <circle cx="110" cy="110" r="3"   fill="#00E5FF" opacity="0.8"/>
+      <circle cx="90"  cy="128" r="2"   fill="#4361EE" opacity="0.7"/>
+      <circle cx="128" cy="90"  r="2"   fill="#4361EE" opacity="0.7"/>
+      <circle cx="100" cy="100" r="2.5" fill="#7B2FF7" opacity="0.6"/>
+      <circle cx="138" cy="138" r="4"   fill="#00E5FF" opacity="0.9"/>
+      <rect x="63"  y="112" width="22" height="14" rx="2" stroke="#4361EE" stroke-width="1" opacity="0.5"/>
+      <line x1="67"  y1="112" x2="67"  y2="126" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="71"  y1="112" x2="71"  y2="126" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="75"  y1="112" x2="75"  y2="126" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="79"  y1="112" x2="79"  y2="126" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <rect x="108" y="104" width="14" height="22" rx="2" stroke="#7B2FF7" stroke-width="1" opacity="0.5"/>
+      <line x1="108" y1="108" x2="122" y2="108" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="108" y1="112" x2="122" y2="112" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="108" y1="116" x2="122" y2="116" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <line x1="108" y1="120" x2="122" y2="120" stroke="#00E5FF" stroke-width="0.7" opacity="0.4"/>
+      <circle cx="138" cy="138" r="5" fill="none" stroke="#00E5FF" stroke-width="1" opacity="0.4"/>
+    </svg>
+  </div>
+  <!-- END: Circuit Corner Ornaments -->
+
+
+  <!-- Core JS Files -->
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <!-- Analytics — loaded LAST so it never delays page content -->
+  <script src="assets/js/analytics.js"></script>
+
+</body>
+</html>
